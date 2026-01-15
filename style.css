@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+.box {
+  padding: 3rem;
+  max-width: 3rem;
+  border-radius: 8px;
+}
+
+.green {
+  background-color: green;
+}
+
+.red {
+  background-color: red;
+}
